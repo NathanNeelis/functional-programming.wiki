@@ -1,4 +1,5 @@
-Welcome to the functional-programming wiki!
+Welcome to my Wiki!  
+Here you can read all about my progress during the data visualization tech track! 
 
 #### Content
 [:scroll: Debrief](https://github.com/NathanNeelis/functional-programming/wiki/Debrief)
