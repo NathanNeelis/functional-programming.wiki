@@ -7,4 +7,4 @@ Here you can read all about my progress during the data visualization tech track
 
 
 #### learning progress
-[:arrow_forward: Arrays & Objects]()
+[:arrow_forward: Arrays & Objects](https://github.com/NathanNeelis/functional-programming/wiki/Arrays-and-objects)
