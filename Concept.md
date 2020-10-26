@@ -7,3 +7,10 @@ Thoughs: I would like to know where all parkingareas are on a map and how many p
 
 Datavis
 <img width="1259" alt="Schermafbeelding 2020-10-23 om 09 59 05" src="https://user-images.githubusercontent.com/55492381/96972145-656c6b00-1516-11eb-8e45-5b39a0fb1ea7.png">
+
+### At which train stations are there parking spots?
+Dataset: Multiple. RDW: Geo data? And NS:Location trainstations? I also noticed they have parking data available?  
+I wans't able yet to connect to the NS API  
+
+Thoughs: Making a geographical map for parking places near train stations and maybe inform the reader about electric charge spots and amount of disabled spots?  
+
