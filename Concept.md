@@ -1,18 +1,31 @@
-## Quick thoughs
-When looking through all the parking datasets I came up with some questions to research.  
+## Research Case
 
-### How many normal, electric and disabled parking spots?
-Dataset: [Specifications parking area](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)  
-Thoughs: I would like to know where all parkingareas are on a map and how many parking spots there are available. And from all these parking spots, how many are there with electric charging points? And maybe I can continue with mapping total disabled spots and extra large spots.  
+### Research questions
+**1. At which train station are you able to park your car?**  
+1.1 And can you also park your car if you need to recharge it?  
+1.2 And can you also park your car if you are disabled?  
 
-Datavis
-<img width="1259" alt="Schermafbeelding 2020-10-23 om 09 59 05" src="https://user-images.githubusercontent.com/55492381/96972145-656c6b00-1516-11eb-8e45-5b39a0fb1ea7.png">
+### Which data do I need?
+* Geolocation for all parking places
+* Geolocation for all train stations
+* Data amount of electric charge parking spots per specific parking place
+* Data amount of disabled parking spots per specific parking place
 
-### At which train stations are there parking spots?
-Dataset: Multiple. RDW: Geo data? And NS:Location trainstations? I also noticed they have parking data available?  
-I wans't able yet to connect to the NS API  
+### Datasets
+* [GPS parkeerlocaties](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34)
+* [Location train stations](https://apiportal.ns.nl/docs/services/Places-API/operations/autoSuggest)
+* [Data electric charging parking](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)
+* [Disabled parking](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)
 
-Thoughs: Making a geographical map for parking places near train stations and maybe inform the reader about electric charge spots and amount of disabled spots?  
+### To do
+* Find a way to locate the parking places with geolocation
+* Connect the electric and disabled data
+* Connect with the NS API
+* Find out what data you can gather from the NS API
 
-<img width="1005" alt="Schermafbeelding 2020-10-26 om 17 57 44" src="https://user-images.githubusercontent.com/55492381/97203235-d5981c80-17b4-11eb-83b7-5b41a726e56d.png">
+### Concept
+Making a geographical map for parking places near train stations and inform the reader about electric charge spots and the amount of disabled spots.  
+
+![station](https://user-images.githubusercontent.com/55492381/97205202-6d970580-17b7-11eb-897c-123833afc26b.jpg)
+
 
