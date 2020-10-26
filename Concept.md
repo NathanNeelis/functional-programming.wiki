@@ -14,3 +14,5 @@ I wans't able yet to connect to the NS API
 
 Thoughs: Making a geographical map for parking places near train stations and maybe inform the reader about electric charge spots and amount of disabled spots?  
 
+<img width="1005" alt="Schermafbeelding 2020-10-26 om 17 57 44" src="https://user-images.githubusercontent.com/55492381/97203235-d5981c80-17b4-11eb-83b7-5b41a726e56d.png">
+
