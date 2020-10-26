@@ -1,4 +1,3 @@
-## Quick thoughs
 When looking through all the parking datasets I came up with some questions to research.  
 
 ### How many normal, electric and disabled parking spots?
