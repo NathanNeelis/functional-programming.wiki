@@ -66,3 +66,6 @@ Or in short:
 ```
 let cleanData= arr.map(keys => keys.replace(/ /, ''));
 ```
+
+##### Resource
+[Nathan in block tech](https://github.com/NathanNeelis/Project-Tech/wiki/High-Order-Functions)
