@@ -4,8 +4,8 @@ At the start I used the survey data from the datavis course.
 Further in my progress I start cleaning data from the RDW api's.  
 
 ### Content
-[Survey data column: Aantal glazen water per dag]()  
-[Survey data column: Kleur ogen]()  
+[Survey data column: Aantal glazen water per dag](https://github.com/NathanNeelis/functional-programming/wiki/cleaning#survey-data-column-aantal-glazen-water-per-dag)  
+[Survey data column: Kleur ogen](https://github.com/NathanNeelis/functional-programming/wiki/cleaning#survey-data-column-oog-kleur)  
 [RDW data: ...]()  
 
 ## Survey data column: Aantal glazen water per dag
