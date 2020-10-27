@@ -1,4 +1,4 @@
-### cleaning data
+### Cleaning data
 My goal is to clean data to useful arrays of data.  
 At the start I used the survey data from the datavis course.   
 Further in my progress I start cleaning data from the RDW api's.  
