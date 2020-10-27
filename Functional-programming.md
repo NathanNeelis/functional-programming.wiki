@@ -49,7 +49,7 @@ function removeEmptySlots(arr){
 ```
 _Notice how I put this method in a separate function? The reason for this is that I now can reuse this function on other datasets as well._
 
-### Map
+#### Map
 Map is another higher-order function. Like filter, it loops through an array, but it creates a new array of all the values of a specific property. In this example I will be creating a new array with all empty spaces in strings removed. For this I will also be using the .replace() method.
 
 Example with the old code:
