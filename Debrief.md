@@ -5,8 +5,8 @@ The client is a dutch newspaper called the ["Volkskrant"](https://www.volkskrant
 The Volkskrant relates to our course of data visualization because they try to inform the readers with a story/article about what the data from big files of data actually show/tell us. 
 
 #### Assignment
-For the Volkskrant we are taking a look at the RDW datasets to find interesting insights for a potential article about parking.
-The subject is "the car in the city" and the datasets contains all kind of information about parking.
+For the Volkskrant we are taking a look at the RDW datasets to find interesting insights for a potential article about the car in the city.
+The subject is "the car in the city" and the datasets contains all kind of information about parking. But we're free to explore other data as well that has to do with the car in the city.
 > In short, we are going to discover insights in the data so the Volkskrant journalists can write a story about it. 
 
 #### Research
