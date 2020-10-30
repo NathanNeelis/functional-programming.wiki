@@ -1,7 +1,7 @@
 ### Cleaning data
 My goal is to clean data to useful arrays of data.  
-At the start I used the survey data from the datavis course.   
-Further in my progress I start cleaning data from the RDW api's.  
+At the start, I used the survey data from the datavis course.   
+Further in my progress, I start cleaning data from the RDW API's.  
 
 ### Content
 [Survey data column: Aantal glazen water per dag](https://github.com/NathanNeelis/functional-programming/wiki/cleaning#survey-data-column-aantal-glazen-water-per-dag)  
@@ -9,7 +9,7 @@ Further in my progress I start cleaning data from the RDW api's.
 [RDW data: ...]()  
 
 ## Survey data column: Aantal glazen water per dag
-Because my coding skills where still a bit rusty, I started off with an easy data column to clean.  
+Because my coding skills are still a bit rusty, I started off with an easy data column to clean.  
 The data in this column are the amount of glasses water the participant drinks each day.  
 
 #### Original column information
@@ -47,7 +47,7 @@ Resource: https://stackoverflow.com/questions/15677869/how-to-convert-a-string-o
 
 
 ## Survey data column: Oog kleur
-To challange myself abit further I choose to clean the eye color data column.  
+To challenge myself a bit further I choose to clean the eye color data column.  
 I want all eye colors to be a HEX color code.  
 
 #### Original column information
@@ -59,7 +59,7 @@ I want all eye colors to be a HEX color code.
 * Convert all input to lowercase
 * Convert all color names to hex color codes
 * Remove all spaces in-between strings
-* Check if there is a hashtag in front the code
+* Check if there is a hashtag in front of the code
 
 #### Convert all input to lowercase
 Before I can start converting all color names to hex color codes, I want all color names to have lowercases.  
@@ -112,7 +112,7 @@ Resource: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Glob
 Resource: Color data https://htmlcolorcodes.com/color-names/  
 
 #### Remove all spaces in strings
-There where some datapoints that had a space between the # and the color code.  
+There were some data points that had a space between the # and the color code.  
 To make these data entries to valid color codes I have to remove the spaces.
 ````javascript
 function removeSpaces(arr) {
@@ -124,7 +124,7 @@ function removeSpaces(arr) {
 #### Check if there is a hashtag in front of the code
 There are a few data entries that just have the color code without the hashtag.  
 To make sure these are valid color codes I have to add a hashtag in front of the code.  
-I got a bit stuck here, because I wanted to do this with (indexOf()), but concluded that this wasnt going to work.  
+I got a bit stuck here, because I wanted to do this with (indexOf()), but concluded that this wasn't going to work.  
 I took a sneak peek at the code of my support group member 'Marco' and found out he was using the charAt() method, this was my break through.  
 ````javascript
 function hexCheck(arr) { // Check if arrayItems start with #
@@ -142,6 +142,6 @@ Resource: https://github.com/marcoFijan/functional-programming/blob/bfa470db102b
 #### New data information
 So after all my data cleaning I still have 93 entry points. But there are still 2 data points not valid.  
 One is a combination of color code and color name.  
-The other is a RGB entry point.  
-At this point the course advances toward the RDW datasets, and for now I decided to move on.  
+The other is an RGB entry point.  
+At this point, the course advances toward the RDW datasets, and for now I decided to move on.  
 
