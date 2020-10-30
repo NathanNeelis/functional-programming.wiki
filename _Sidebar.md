@@ -9,5 +9,5 @@
 [:coffin: Functional programming](https://github.com/NathanNeelis/functional-programming/wiki/Functional-programming)  
 [:school_satchel: Functional patterns](https://github.com/NathanNeelis/functional-programming/wiki/functional-patterns) 
 
-#### :film_projector: Process
-[:mag: Research]()  
+#### :cinema: Process
+[:mag: Research process](https://github.com/NathanNeelis/functional-programming/wiki/Research-process)  
