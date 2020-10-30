@@ -76,3 +76,17 @@ The same for my variables, the name indicates which values are attached to that 
 ```javascript
 let eyeColorDataLowerCase = toLowerCase(allEyeColorData);
 ```
+
+### Pure functions
+In my code, I am using pure functions. All functions take a parameter as a value to work with and then return a (new) value.  
+The example below takes an argument "arr" which is an array of data and takes that data to filter out all values that are not empty and put these in a new array and returns that new array.
+```javascript
+function removeEmptySlots(arr) {
+    let cleanData = arr.filter(keys => keys != "");
+    return cleanData;
+}
+```
+
+
+
+
