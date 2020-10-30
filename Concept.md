@@ -7,10 +7,10 @@
 > Assumption: I think there will be at least 4 electric charge parking spots for each parking area. But I also think this number will increase if the total amount of parking spots increases. Let's say 2 electric for each 150 parking spots.
 
 **Sub question 2:** Are you able to park your car if you are disabled?   
-> Assumption: This has to be a must. But often there are only like 2 or 3 disabled parking places. I'm intrigued to find out if there are more on bigger parking area's.
+> Assumption: This has to be a must. But often there are only 2 or 3 disabled parking places. I'm intrigued to find out if there are more on the bigger parking areas.
 
-**Sub question 3:** Where can you grab a OV-fiets after you parked your car?
-> Assumption: In The Netherlands you can rend a bike at train stations, these are called an OV-fiets. I assume if you can park your car there would be 5-10 bikes available to enter the city center from there on out.
+**Sub question 3:** Where can you grab an OV-fiets after you parked your car?
+> Assumption: In The Netherlands, you can rend a bike at train stations, these are called an OV-fiets. I assume if you can park your car there would be 5-10 bikes available to enter the city center from there on out.
 
 **(Optional) Sub question 4:** Which P+R is the best parking spot for visiting Amsterdam Central station?
 > Assumption: That depends on price and location with a decent public transport option. I know for a fact that the one in Amsterdam Noord is a decent one, although I don't know much about the other P+R's.
@@ -24,7 +24,7 @@ Dataset: [RDW dataset: Geometrie gebied](https://opendata.rdw.nl/Parkeren/Open-D
 Dataset: [NS API - P+R locations](https://apiportal.ns.nl/docs/services/Places-API/operations/autoSuggest)  
 
 **Electric charge and disabled parking spaces**  
-Variables: total amount parking spaces, electric charge parking spaces, disabled parking spaces.  
+Variables: total amount of parking spaces, electric charge parking spaces, disabled parking spaces.  
 Dataset: [RDW dataset: Specificaties parkeergebieden](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)  
 
 **NS station locations**  
@@ -39,6 +39,6 @@ Dataset: [NS API - Places](https://apiportal.ns.nl/docs/services/Places-API/oper
 ### Concept
 Making a geographical map for parking places near train stations and inform the reader about electric charge spots and the amount of disabled spots.  
 
-![station](https://user-images.githubusercontent.com/55492381/97205202-6d970580-17b7-11eb-897c-123833afc26b.jpg)
+<img width="820" alt="Schermafbeelding 2020-10-30 om 10 32 43" src="https://user-images.githubusercontent.com/55492381/97689105-6748a800-1a9b-11eb-98f7-9ba9dd1b3fe6.png">
 
 
