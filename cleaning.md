@@ -23,7 +23,7 @@ The data in this column are the amount of glasses water the participant drinks e
 #### Remove all empty keys
 In order to use the data, I want to remove all empty keys in the array.  
 The code below is how:  
-```
+```javascript
 function removeEmptySlots(arr) {
     let cleanData = arr.filter(keys => keys != "");
     return cleanData;
@@ -33,7 +33,7 @@ function removeEmptySlots(arr) {
 #### Convert strings to integers
 To use this data I can imagine one would prefer the data in numbers (integers) instead of strings.  
 In the code below I convert the string to integers by using the following code:
-````
+````javascript
 function stringToNumbers(arr) {
     let newCleanData = arr.map(x => +x);
     return newCleanData;
@@ -64,7 +64,7 @@ I want all eye colors to be a HEX color code.
 #### Convert all input to lowercase
 Before I can start converting all color names to hex color codes, I want all color names to have lowercases.  
 Below here is the code I wrote to convert all array data to lowercases:  
-````
+````javascript
 function toLowerCase(arr) {
     let newCleanData = arr.map(x => x.toLowerCase());
     return newCleanData;
@@ -76,7 +76,7 @@ To have a uniform array of hex color codes I have to convert all color names to 
 I checked on a website (see resources) which color name pares with which hex color code.  
 After that I converted the names by using the .replace() method shown in the code below:    
 Not all of these color names are present in the original data, but for future data, I took all of the main colors to convert.  
-````
+````javascript
 function replaceColorNamesToHexcolors(arr) {
     var cleanData = arr.map(
         x => {
@@ -114,7 +114,7 @@ Resource: Color data https://htmlcolorcodes.com/color-names/
 #### Remove all spaces in strings
 There where some datapoints that had a space between the # and the color code.  
 To make these data entries to valid color codes I have to remove the spaces.
-````
+````javascript
 function removeSpaces(arr) {
     let cleanData = arr.map(keys => keys.replace(/ /, ''));
     return cleanData; 
@@ -126,7 +126,7 @@ There are a few data entries that just have the color code without the hashtag.
 To make sure these are valid color codes I have to add a hashtag in front of the code.  
 I got a bit stuck here, because I wanted to do this with (indexOf()), but concluded that this wasnt going to work.  
 I took a sneak peek at the code of my support group member 'Marco' and found out he was using the charAt() method, this was my break through.  
-````
+````javascript
 function hexCheck(arr) { // Check if arrayItems start with #
     let cleanData = arr;
     for (result in cleanData) {
