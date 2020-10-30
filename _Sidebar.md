@@ -14,3 +14,6 @@
 #### :cinema: Process
 [:mag: Research process](https://github.com/NathanNeelis/functional-programming/wiki/Research-process)  
   
+#### :link: Code documents
+[:man_technologist: API Dataset code](https://github.com/NathanNeelis/functional-programming/blob/master/js/scriptApi.js)  
+[:man_technologist: Survey data code](https://github.com/NathanNeelis/functional-programming/blob/master/js/surveyData_script.js)  
