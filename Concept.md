@@ -38,6 +38,8 @@ Dataset: [NS API - Places](https://apiportal.ns.nl/docs/services/Places-API/oper
 
 ### Concept
 Making a geographical map for parking places near train stations and inform the reader about electric charge spots and the amount of disabled spots.  
+  
+In the drawing below I visualized my idea for the first time. In my concept, the orange dots are the parking areas where you can park your car. The green ones are free P+R parking places. I'm not 100% sure yet if I want to highlight the difference.
 
 <img width="820" alt="Schermafbeelding 2020-10-30 om 10 32 43" src="https://user-images.githubusercontent.com/55492381/97689105-6748a800-1a9b-11eb-98f7-9ba9dd1b3fe6.png">
 
