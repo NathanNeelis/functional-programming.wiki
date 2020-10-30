@@ -1,6 +1,6 @@
 ### :cactus: Content
 [:scroll: Debrief](https://github.com/NathanNeelis/functional-programming/wiki/Debrief)  
-[:thought_balloon: Thoughs](https://github.com/NathanNeelis/functional-programming/wiki/Quick-thoughs)  
+[:thought_balloon: Insights](https://github.com/NathanNeelis/functional-programming/wiki/Insights)  
 [:bulb: Concept](https://github.com/NathanNeelis/functional-programming/wiki/concept)  
 [:new: Cleaning](https://github.com/NathanNeelis/functional-programming/wiki/cleaning)  
 
