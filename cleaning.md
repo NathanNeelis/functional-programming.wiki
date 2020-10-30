@@ -7,6 +7,7 @@ Further in my progress, I start cleaning data from the RDW API's.
 [Survey data column: Aantal glazen water per dag](https://github.com/NathanNeelis/functional-programming/wiki/cleaning#survey-data-column-aantal-glazen-water-per-dag)  
 [Survey data column: Kleur ogen](https://github.com/NathanNeelis/functional-programming/wiki/cleaning#survey-data-column-oog-kleur)  
 [RDW data: ...]()  
+_Cleaning RDW data or other data from API's will be added later on_
 
 ## Survey data column: Aantal glazen water per dag
 Because my coding skills are still a bit rusty, I started off with an easy data column to clean.  
