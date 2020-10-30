@@ -71,6 +71,8 @@ function replaceColorNamesToHexcolors(arr) {
                 .replace(/white/, '#FFFFFF');
 
         });
+    return cleanData; // Array with colornames converted to hex colors.
+}
 ```
 The same for my variables, the name indicates which values are attached to that variable. For example "eyeColorDataLowerCase" clearly indicates that it contains all eye color data in lowercase. Also in the function, you can see that I pass in all the eye color data.  
 ```javascript
@@ -87,6 +89,27 @@ function removeEmptySlots(arr) {
 }
 ```
 
-
+### Higher order functions
+I wrote some documentation on the higher-order functions [here](https://github.com/NathanNeelis/functional-programming/wiki/Functional-programming#higher-order-functions) in my wiki. Here I will give two examples of high-order functions that I used to create new arrays instead of changing the original one. 
+#### filter
+Same code example as above, it takes an array of data, filters out what I want to have and returns those values in a new array.
+```javascript
+function removeEmptySlots(arr) {
+    let cleanData = arr.filter(keys => keys != "");
+    return cleanData;
+}
+```
+#### map
+As I already used this example above, I shortend it to just one value to replace. In this example it takes all values from an array and changes the values to what I want to change, in this case the color names to hex color codes. After changing the values it returns all the values in a new array.
+```javascript
+function replaceColorNamesToHexcolors(arr) {
+    var cleanData = arr.map(
+        x => {
+            return x
+                .replace(/blauw/, '#0000FF')
+        });
+    return cleanData; // Array with colornames converted to hex colors.
+}
+```
 
 
