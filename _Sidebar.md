@@ -10,4 +10,4 @@
 [:school_satchel: Functional patterns](https://github.com/NathanNeelis/functional-programming/wiki/functional-patterns) 
 
 #### :film_projector: Process
-[:rabbit: Research]()  
+[:mag: Research]()  
